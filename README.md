@@ -63,6 +63,10 @@ Pricing is set by the Actor on Apify and can change: see the [pricing page](http
 - Apify MCP tool for AI agents: https://mcp.apify.com?tools=xsi/mcp-remote-conformance-interop-qa
 - XSI-Ai: https://xsi-ai.com
 
+## n8n workflow
+
+Importable n8n workflow: [n8n/mcp-remote-conformance-interop-qa-n8n.json](n8n/mcp-remote-conformance-interop-qa-n8n.json). It calls the public paid Apify Actor [xsi/mcp-remote-conformance-interop-qa](https://apify.com/xsi/mcp-remote-conformance-interop-qa) at `https://api.apify.com/v2/acts/xsi~mcp-remote-conformance-interop-qa/run-sync-get-dataset-items` with a `maxTotalChargeUsd` cap. The buyer uses their own Apify token and pays on Apify. No Base USDC wallet is required. This file is not an n8n library listing.
+
 ## License
 
 MIT
