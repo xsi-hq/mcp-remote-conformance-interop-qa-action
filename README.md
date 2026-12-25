@@ -1,5 +1,7 @@
 # MCP Conformance and Interop QA (Apify)
 
+Product page: https://xsi-hq.github.io/paid-apify-catalog/mcp-remote-conformance-interop-qa/
+
 GitHub Action that runs the public Apify Actor [xsi/mcp-remote-conformance-interop-qa](https://apify.com/xsi/mcp-remote-conformance-interop-qa) and writes the dataset rows to results.json.
 
 The Actor is paid per event on Apify and is billed to the Apify account whose token you provide. No Base USDC wallet is needed.
