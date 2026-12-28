@@ -1,56 +1,11 @@
-name: MCP Conformance and Interop QA (Apify)
-description: Check remote MCP conformance with the xsi/mcp-remote-conformance-interop-qa Apify Actor.
-author: xsi
-branding:
-  icon: box
-  color: blue
-inputs:
-  apify-token:
-    description: Apify API token of the account that runs and pays for the Actor (pay per event on Apify).
-    required: true
-  urls:
-    description: Public MCP endpoint URLs, one per line. Optional if url is set.
-    required: false
-    default: ''
-  url:
-    description: Single public MCP endpoint URL, alternative to urls.
-    required: false
-    default: ''
-  output-dir:
-    description: Directory where results.json is written.
-    required: false
-    default: 'mcp-conformance'
-  max-charge-usd:
-    description: Maximum amount in USD the Actor run may charge to the Apify account, at least 0.01. Sent as maxTotalChargeUsd.
-    required: false
-    default: '1'
-  timeout-seconds:
-    description: Maximum time to wait for the Actor run, from 30 to 3600 seconds.
-    required: false
-    default: '600'
-outputs:
-  row-count:
-    description: Number of dataset rows written to results.json.
-    value: ${{ steps.extract.outputs.row-count }}
-  error-count:
-    description: Number of dataset rows that carry an error.
-    value: ${{ steps.extract.outputs.error-count }}
-  results-json:
-    description: Path of results.json.
-    value: ${{ steps.extract.outputs.results-json }}
-  output-dir:
-    description: Directory containing the result files.
-    value: ${{ steps.extract.outputs.output-dir }}
+name: Withdrawn — XSI-AI
+description: Withdrawn 2026-12-28 by owner decision. No product is offered. Do not use this action or send payment.
+author: XSI-AI
 runs:
   using: composite
   steps:
-    - id: extract
+    - name: Withdrawn
       shell: bash
-      env:
-        APIFY_TOKEN: ${{ inputs.apify-token }}
-        INPUT_URLS: ${{ inputs.urls }}
-        INPUT_URL: ${{ inputs.url }}
-        INPUT_OUTPUT_DIR: ${{ inputs.output-dir }}
-        INPUT_MAX_CHARGE_USD: ${{ inputs.max-charge-usd }}
-        INPUT_TIMEOUT_SECONDS: ${{ inputs.timeout-seconds }}
-      run: node "${{ github.action_path }}/scripts/extract.mjs"
+      run: |
+        echo "::error::This XSI-AI action was withdrawn from sale and public exposure on 2026-12-28 by owner decision. No product is offered. Do not send payment. Contact: bilal@xsi-ai.com"
+        exit 1
